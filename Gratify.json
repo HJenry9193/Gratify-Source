@@ -12,6 +12,13 @@
       "tintColor": "#1dda63",
       "versions": [
         {
+          "version": "0.7.0",
+          "date": "2026-12-11T15:15:00+09:00",
+          "downloadURL": "https://github.com/HJenry9193/Gratify-Source/releases/download/gratify-0.7.0/gratify-0.7.0.ipa",
+          "size": 126000000,
+          "localizedDescription": "스포티파이 버전: v9.1.88\nGratify 버전: v0.7.0\n\n* 릴리스 노트\nBetterLyrics, LyricsPlus 가사 제공자 추가\n고음질 음원 소스 추가\n"
+        },
+        {
           "version": "9.1.88",
           "date": "2026-11-12T12:36:00+09:00",
           "downloadURL": "https://github.com/HJenry9193/Gratify-Source/releases/download/gratify/gratify-0.6.0.ipa",
